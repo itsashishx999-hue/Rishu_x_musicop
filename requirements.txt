@@ -1,8 +1,10 @@
-pyrofork
+kurigram
 tgcrypto
-py-tgcalls
+py-tgcalls>=2.2.0
 yt-dlp
 psutil
 python-dotenv
-pymongo[srv]
-gTTS
+pymongo
+motor
+aiohttp
+Pillow
