@@ -1,8 +1,0 @@
-pyrofork
-tgcrypto
-py-tgcalls
-yt-dlp
-psutil
-python-dotenv
-pymongo[srv]
-gTTS
